@@ -1,0 +1,16 @@
+{
+  "revelationTimestamp": 1704067200,
+  "centralRateSteps": [
+    { "effectiveTimestamp": 1704067200, "rateUSD": 6.2712 },
+    { "effectiveTimestamp": 1735689600, "rateUSD": 6.4280 }
+  ],
+  "bandFraction": 0.016319444444444444,
+  "touristSpread": 0.02,
+  "economy": {
+    "reservesTargetBillionsAKT": 48.0,
+    "reservesHalfLifeYears": 6.0,
+    "tradeShareTargetPercent": 4.5,
+    "tradeShareHalfLifeYears": 8.0,
+    "annualInflationPercent": 0.08
+  }
+}
