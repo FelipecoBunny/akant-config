@@ -1,16 +1,19 @@
 {
-  "revelationTimestamp": 1704067200,
-  "centralRateSteps": [
-    { "effectiveTimestamp": 1704067200, "rateUSD": 6.1182 },
-    { "effectiveTimestamp": 1735689600, "rateUSD": 6.2712 }
-  ],
+  "revelationTimestamp": 1704096000,
+"centralRateSteps": [
+  { "effectiveTimestamp": 1704096000, "rateUSD": 5.9690 },
+  { "effectiveTimestamp": 1735718400, "rateUSD": 6.1182 },
+  { "effectiveTimestamp": 1767254400, "rateUSD": 6.2712 }
+],
   "bandFraction": 0.016319444444444444,
   "touristSpread": 0.02,
   "economy": {
-    "reservesTargetBillionsAKT": 48.0,
-    "reservesHalfLifeYears": 6.0,
-    "tradeShareTargetPercent": 4.5,
-    "tradeShareHalfLifeYears": 8.0,
-    "annualInflationPercent": 0.08
+  "reservesTargetBillionsAKT": 48.0,
+  "reservesMidpointYears": 6.0,
+  "reservesSteepness": 0.6,
+  "tradeShareTargetPercent": 4.5,
+  "tradeShareMidpointYears": 8.0,
+  "tradeShareSteepness": 0.5,
+  "annualInflationPercent": 0.08
   }
 }
